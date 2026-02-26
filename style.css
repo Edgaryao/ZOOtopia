@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+.navbar a:hover {
+    background: #e0dfdf;
+    border-radius: 6px;
+    width: 100%;
+    transition: .3s;
+}
+
+/* --------------PAGE D'ACCEUIL-------------- */
+.Acceuil {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.contenu-acceuil {
+    max-width: 70%;
+
+}
+
+.bouton{
+    display:flex;
+    justify-content: space-between;
+}
+.contenu-acceuil h2 {
+    color: #081b29;
+    font-size: 4em;
+    font-weight: 900;
+}
+.contenu-acceuil i {
+    font-size: 1.5em;
+}
+.contenu-acceuil a {
+    display: flex;
+    justify-content: center;
+    width: 200px;
+    text-decoration: none;
+    font-size: 2em;
+    font-weight: bold;
+    margin: 10px 0 40px;
+    border: 2px solid green;
+    color: #e0dfdf;
+    border-radius: 34px;
+    background-color: green;
+
+}
+
+.contenu-acceuil a:hover {
+    transform: translateY(-10px);
+
+}
+
+.contenu-acceuil img:hover , .contenu-acceuil h2:hover {
+    transform: scale(1.2);
+}
+
+/* ---------- CONTENU RESPONSIVE (SECTION ACCEUIL) ---------- */
+@media (max-width: 820px) {
+
+    .Acceuil {
+        flex-direction: column;
+        height: auto;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+
+    .contenu-acceuil {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .contenu-acceuil h1 {
+        font-size: 3em;
+        line-height: 1;
+    }
+
+
+    .contenu-acceuil p {
+        font-size: 1.2em;
+        line-height: 1.4;
+        margin: 15px 0 30px;
+    }
+
+
+
+}
